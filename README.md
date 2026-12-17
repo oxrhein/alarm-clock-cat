@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/oxrhein/alarm-clock-cat/reward.svg)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
 Entry for the make.fun bounty "World's Worst Alarm Clock: Wake the Cat":
-https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
+https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
+(https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
 A huge, blissfully asleep orange tabby curls around a tiny twin-bell alarm
 clock and, with one big paw, pulls a little knitted blanket over it —
