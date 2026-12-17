@@ -4,24 +4,47 @@
 [![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/oxrhein/alarm-clock-cat/rank.svg)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 [![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/oxrhein/alarm-clock-cat/reward.svg)](https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-Entry for the make.fun bounty "World's Worst Alarm Clock: Wake the Cat":
+An entry for the make.fun bounty
+"World's Worst Alarm Clock: Wake the Cat":
 https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3
-(https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
+(competition page:
+https://make.fun/c/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3)
 
-A huge, blissfully asleep orange tabby curls around a tiny twin-bell alarm
-clock and, with one big paw, pulls a little knitted blanket over it —
-tucking the clock into bed like a parent. The clock is utterly spent:
-droopy half-closed eyes, bells slumped like tired ears, tiny arms limp,
-its ringing hammer dropped on the rug, mouth open in a small defeated
-yawn. It came to wake the cat; the cat put it to sleep instead. No text,
-letters or numerals anywhere in the picture.
+## The picture
 
-## Run
+A huge orange tabby sleeps blissfully, curled around a tiny
+twin-bell alarm clock. With one big paw the cat pulls a little
+knitted blanket over the clock, tucking it into bed the way a
+parent tucks in a child.
+
+The clock is completely spent. Its eyes droop half closed, its
+bells slump like tired ears, its small arms hang limp, its
+ringing hammer lies dropped on the rug, and its mouth opens in
+a small defeated yawn. It came to wake the cat; the cat put it
+to sleep instead.
+
+The joke needs no caption, so there is none: the image contains
+no text, no letters, and no numerals anywhere. Even the clock
+face carries only plain tick marks.
+
+## How it runs
 
 ```sh
 python3 main.py
 ```
 
-Writes `entry.png` (1024x1024 JPEG, under 1 MiB) to `$MAKEFUN_OUTPUT_DIR`
-or `/output` when that variable is unset. Stdlib only — no image library
-is needed; the JPEG is validated by reading its own markers before copying.
+The finished artwork ships in this repository as `clock.jpg`,
+a 1024x1024 JPEG under the 1 MiB gate cap. The program reads
+that file, validates it by walking its JPEG markers (start of
+image, end of image, and the start-of-frame header that holds
+the dimensions), and then copies the validated bytes unchanged
+to `entry.png`.
+
+The entry is written to `$MAKEFUN_OUTPUT_DIR/entry.png`, or to
+`/output/entry.png` when that variable is not set. The output
+folder is created if missing, but never deleted or emptied.
+
+Only the Python standard library is used. There is no image
+library dependency and no PIL import, so the entry runs the
+same in the grading environment as it does here, and the bytes
+the judge sees are exactly the picture in this repository.
